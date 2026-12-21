@@ -35,7 +35,26 @@
   .items { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
-  .intro { padding: 120px 16px 40px; }
-  .items { grid-template-columns: 1fr; gap: 12px; }
-  .product { padding: 14px 18px; }
+  .intro { padding: 108px 16px 32px; }
+  .intro h1 { text-wrap: balance; }
+  .intro p { margin: 12px auto 22px; font-size: .9rem; text-wrap: balance; }
+  .intro nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .intro nav a { justify-content: center; padding: 8px 4px; min-height: 44px; font-size: clamp(.75rem, 3.4vw, .875rem); }
+  .group { margin-bottom: 32px; scroll-margin-top: 96px; }
+  .group h2 { font-size: 1.35rem; margin-bottom: 12px; }
+  .items { gap: 14px 10px; }
+  .product {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: clamp(12px, 3.5vw, 16px);
+    font-size: clamp(.875rem, 3.8vw, 1rem);
+    line-height: 1.35;
+    letter-spacing: -.02em;
+  }
+  .product img { width: 38px; height: 38px; border-radius: 10px; }
+  .product svg { grid-area: 1 / 2; width: 18px; }
+  .product span { grid-column: 1 / -1; overflow-wrap: anywhere; }
+  .product small { font-size: .75rem; margin-top: 4px; letter-spacing: normal; }
+  .product:last-child:nth-child(odd) { grid-column: 1 / -1; display: flex; }
 }
