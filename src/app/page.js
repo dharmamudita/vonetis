@@ -200,9 +200,9 @@ export default function HomePage() {
           <div className={`${styles.whyGrid} reveal-stagger`}>
             {(() => {
               const whyChooseUs = [
-                { title: 'Kualitas Tanpa Kompromi', desc: 'Setiap project dikerjakan oleh expert dengan standar industri tertinggi.', icon: <Sparkles size={28} color="var(--emerald)" /> },
-                { title: 'Kecepatan Presisi', desc: 'Selesai tepat waktu tanpa mengorbankan detail dan kualitas akhir.', icon: <Zap size={28} color="var(--emerald)" /> },
-                { title: 'Garansi Kepuasan', desc: 'Revisi terstruktur hingga hasil benar-benar sesuai dengan ekspektasi Anda.', icon: <Shield size={28} color="var(--emerald)" /> },
+                { title: 'Kualitas Tanpa Kompromi', desc: 'Setiap project dikerjakan oleh expert dengan standar industri tertinggi.', icon: <Sparkles size={28} color="var(--sky)" /> },
+                { title: 'Kecepatan Presisi', desc: 'Selesai tepat waktu tanpa mengorbankan detail dan kualitas akhir.', icon: <Zap size={28} color="var(--sky)" /> },
+                { title: 'Garansi Kepuasan', desc: 'Revisi terstruktur hingga hasil benar-benar sesuai dengan ekspektasi Anda.', icon: <Shield size={28} color="var(--sky)" /> },
               ];
               return whyChooseUs.map((item, i) => (
                 <SpotlightCard key={i} className={styles.whyCard}>

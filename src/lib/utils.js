@@ -7,8 +7,8 @@ import { FileText, MonitorPlay, Trophy, FileBadge, GraduationCap, Video, Camera,
  * Brand identity
  */
 export const BRAND_NAME = 'VONETIS';
-export const BRAND_COLOR = '#397044';
-export const BRAND_GRADIENT = 'linear-gradient(135deg, #255537, #397044)';
+export const BRAND_COLOR = '#0047ff';
+export const BRAND_GRADIENT = 'linear-gradient(135deg, #0047ff, #1d4ed8)';
 
 /**
  * WhatsApp contact (semua chat & pesanan diarahkan ke sini)

@@ -153,7 +153,7 @@ export default function OrderPage() {
                 </div>
                 <div className={styles.reviewItem}>
                   <span className={styles.reviewLabel}>Estimasi Harga</span>
-                  <span className={styles.reviewValue} style={{ fontSize: 'var(--text-xl)', fontWeight: 700, color: 'var(--green)' }}>
+                  <span className={styles.reviewValue} style={{ fontSize: 'var(--text-xl)', fontWeight: 700, color: 'var(--lime)' }}>
                     Mulai {formatRupiah(selectedService?.priceStart ?? 0)}
                   </span>
                 </div>

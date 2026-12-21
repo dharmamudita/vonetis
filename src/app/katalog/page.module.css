@@ -3,9 +3,10 @@
   text-align: center;
   padding: 150px 20px 52px;
   background:
-    linear-gradient(transparent 62%, var(--bg-page)),
-    radial-gradient(ellipse 58% 86% at 50% 60%, #fffdf7 28%, transparent),
-    url('/theme/meadow.jpg') center 46% / cover;
+    linear-gradient(to top, var(--bg-page), transparent 60%),
+    linear-gradient(#428aff1c 1px, transparent 1px) center / 36px 36px,
+    linear-gradient(90deg, #428aff1c 1px, transparent 1px) center / 36px 36px,
+    radial-gradient(ellipse at 0 10%, #0047ff40, transparent 60%);
 }
 .intro h1 { font-size: clamp(2.3rem, 5vw, 4rem); letter-spacing: -.05em; line-height: 1.18; }
 .intro p { margin: 16px auto 28px; color: var(--text-secondary); }
@@ -21,21 +22,20 @@
   background: var(--bg-primary);
   border: 1px solid var(--glass-border-light);
   border-radius: var(--radius-xl);
-  box-shadow: 0 3px 0 var(--green-100);
+  box-shadow: 0 3px 0 var(--chip-bg);
   transition: transform var(--transition-fast), border-color var(--transition-fast);
   font-size: 1.125rem;
   font-weight: 800;
 }
-.product img { object-fit: contain; border-radius: 12px; }
-.product small { display: block; color: var(--green); font-weight: 600; font-size: .82rem; }
-.product svg { margin-left: auto; color: var(--green); }
-.product:hover, .product:focus-visible { transform: translateY(-3px); border-color: var(--green); }
+.product img { object-fit: contain; background: white; padding: 4px; border-radius: 12px; }
+.product small { display: block; color: var(--lime); font-weight: 600; font-size: .82rem; }
+.product svg { margin-left: auto; color: var(--lime); }
+.product:hover, .product:focus-visible { transform: translateY(-3px); border-color: var(--lime); }
 @media (max-width: 960px) {
   .items { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .intro { background-size: auto, 170% 100%, cover; background-position: center; }
 }
 @media (max-width: 640px) {
-  .intro { padding: 120px 16px 40px; background-color: var(--bg-page); background-blend-mode: normal, normal, soft-light; }
+  .intro { padding: 120px 16px 40px; }
   .items { grid-template-columns: 1fr; gap: 12px; }
   .product { padding: 14px 18px; }
 }
