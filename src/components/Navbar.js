@@ -11,6 +11,7 @@ import styles from './Navbar.module.css';
 const navLinks = [
   { href: '/', label: 'Beranda' },
   { href: '/services', label: 'Layanan' },
+  { href: '/katalog', label: 'Katalog' },
   { href: '/order', label: 'Pesan' },
   { href: '/contact', label: 'Kontak' },
 ];

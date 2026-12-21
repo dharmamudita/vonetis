@@ -1,84 +1,70 @@
-/* ========================================
-   VONETIS — Premium Design System v5
-   THEME: OCEAN & ICE BLUE + FROSTED GLASS
-   ======================================== */
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+/* VONETIS — Meadow */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('/theme/jakarta.ttf') format('truetype');
+  font-weight: 200 800;
+  font-display: swap;
+}
 
 :root {
-  /* ---- Core Colors: Biru Laut & Biru Ice ---- */
-  --ocean: #0284c7;          /* Biru Laut Utama (Sky-600) */
-  --ocean-light: #38bdf8;    /* Biru Ice Cerah (Sky-400) */
-  --ocean-lighter: #7dd3fc;  /* Biru Ice Halus (Sky-300) */
-  --ocean-dark: #0369a1;     /* Deep Sea Blue (Sky-700) */
-  --ocean-darkest: #071e3d;  /* Midnight Abyssal Navy */
-  --ocean-50: #f0f8ff;       /* Crisp Ice White */
-  --ocean-100: #e0f2fe;      /* Soft Glacier */
-  --ocean-200: #bae6fd;      /* Pale Ice */
 
-  --ice: #00b4d8;            /* Crystal Ice Blue */
-  --ice-light: #38bdf8;      /* Luminous Ice Glow */
+  --green: #397044;
+  --green-light: #86bb78;
+  --green-lighter: #a3d9a5;
+  --green-dark: #255537;
+  --green-darkest: #203c30;
+  --green-50: #ebf2e8;
+  --green-100: #dcecd7;
+  --green-200: #bcd9b4;
 
-  /* Aliases for 100% component compatibility */
-  --green: var(--ocean);
-  --green-light: var(--ocean-light);
-  --green-lighter: var(--ocean-lighter);
-  --green-dark: var(--ocean-dark);
-  --green-darkest: var(--ocean-darkest);
-  --green-50: var(--ocean-50);
-  --green-100: var(--ocean-100);
-  --green-200: var(--ocean-200);
-
-  --emerald: var(--ice);
-  --emerald-light: var(--ice-light);
+  --emerald: #4e8752;
+  --emerald-light: var(--green-light);
 
   /* Background */
-  --bg-primary: #ffffff;
-  --bg-secondary: #f8fbfe;
-  --bg-tertiary: #f0f7fc;
-  --bg-page: #ffffff;
+  --bg-primary: #fffdf7;
+  --bg-secondary: #fbf6ea;
+  --bg-tertiary: #ebf2e8;
+  --bg-page: #f7f5eb;
 
   /* Text */
-  --text-primary: #0a192f;
-  --text-secondary: #3b5266;
-  --text-tertiary: #7d96ab;
-  --text-accent: var(--ocean);
+  --text-primary: #233b2b;
+  --text-secondary: #415844;
+  --text-tertiary: #586b59;
+  --text-accent: var(--green);
 
   /* Gradients */
-  --gradient-primary: linear-gradient(135deg, var(--ocean-dark), var(--ocean));
-  --gradient-emerald: linear-gradient(135deg, var(--ocean), var(--ice-light));
-  --gradient-glow: conic-gradient(from 180deg at 50% 50%, var(--ocean-light) 0deg, var(--ice-light) 180deg, var(--ocean-light) 360deg);
-  
-  /* Mesh Backgrounds - OCEAN & ICE BLUE */
-  --mesh-light: 
-    radial-gradient(at 0% 0%, rgba(2, 132, 199, 0.12) 0px, transparent 60%),
-    radial-gradient(at 100% 0%, rgba(56, 189, 248, 0.1) 0px, transparent 60%),
-    radial-gradient(at 100% 100%, rgba(2, 132, 199, 0.12) 0px, transparent 60%),
-    radial-gradient(at 0% 100%, rgba(56, 189, 248, 0.1) 0px, transparent 60%);
+  --gradient-primary: linear-gradient(135deg, var(--green-dark), var(--green));
+  --gradient-emerald: linear-gradient(135deg, var(--green), #527738);
+  --gradient-glow: conic-gradient(from 180deg at 50% 50%, var(--green-light) 0deg, var(--emerald-light) 180deg, var(--green-light) 360deg);
 
-  /* ---- Ultra Glass - ICE TINTED ---- */
-  --glass-bg: rgba(240, 248, 255, 0.65); /* Ice tinted */
-  --glass-bg-hover: rgba(224, 242, 254, 0.75); /* Soft Ice tinted */
-  --glass-border: rgba(2, 132, 199, 0.18);
-  --glass-border-light: rgba(2, 132, 199, 0.35);
-  --glass-border-dark: rgba(2, 132, 199, 0.75);
+  --mesh-light: 
+    radial-gradient(at 0% 0%, rgba(57, 112, 68, 0.12) 0px, transparent 60%),
+    radial-gradient(at 100% 0%, rgba(134, 187, 120, 0.1) 0px, transparent 60%),
+    radial-gradient(at 100% 100%, rgba(57, 112, 68, 0.12) 0px, transparent 60%),
+    radial-gradient(at 0% 100%, rgba(134, 187, 120, 0.1) 0px, transparent 60%);
+
+  /* Glass */
+  --glass-bg: rgba(255, 253, 247, 0.86);
+  --glass-bg-hover: rgba(220, 236, 215, 0.75);
+  --glass-border: rgba(57, 112, 68, 0.18);
+  --glass-border-light: rgba(57, 112, 68, 0.35);
+  --glass-border-dark: rgba(57, 112, 68, 0.75);
   --glass-blur: blur(24px) saturate(180%);
   --glass-blur-heavy: blur(32px) saturate(190%);
-  
-  /* Premium Shadows */
-  --shadow-subtle: 0 4px 24px -4px rgba(2, 132, 199, 0.08), 0 2px 8px -2px rgba(2, 132, 199, 0.04);
-  --shadow-elevated: 0 12px 32px -8px rgba(2, 132, 199, 0.18), 0 4px 16px -4px rgba(2, 132, 199, 0.08);
-  --shadow-float: 0 24px 48px -12px rgba(2, 132, 199, 0.22), 0 8px 24px -8px rgba(2, 132, 199, 0.1);
-  --shadow-glow: 0 0 32px rgba(56, 189, 248, 0.35);
-  
-  /* Inner Highlights (for 3D effect) */
+
+  /* Shadows */
+  --shadow-subtle: 0 4px 24px -4px rgba(57, 112, 68, 0.08), 0 2px 8px -2px rgba(57, 112, 68, 0.04);
+  --shadow-elevated: 0 12px 32px -8px rgba(57, 112, 68, 0.18), 0 4px 16px -4px rgba(57, 112, 68, 0.08);
+  --shadow-float: 0 24px 48px -12px rgba(57, 112, 68, 0.22), 0 8px 24px -8px rgba(57, 112, 68, 0.1);
+  --shadow-glow: 0 0 32px rgba(134, 187, 120, 0.35);
+
   --inner-light: inset 0 1px 1px rgba(255, 255, 255, 0.8), inset 0 0 0 1px rgba(255, 255, 255, 0.4);
   --inner-light-strong: inset 0 2px 2px rgba(255, 255, 255, 1), inset 0 0 0 1px rgba(255, 255, 255, 0.6);
 
   /* Typography */
-  --font-display: 'Outfit', sans-serif;
-  --font-body: 'Inter', sans-serif;
-  --font-accent: 'Space Grotesk', sans-serif;
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-accent: 'Plus Jakarta Sans', sans-serif;
 
   --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem; --text-lg: 1.125rem;
   --text-xl: 1.25rem; --text-2xl: 1.5rem; --text-3xl: 2rem; --text-4xl: 2.5rem;
@@ -89,7 +75,7 @@
   --space-12: 3rem; --space-16: 4rem; --space-20: 5rem; --space-24: 6rem; --space-32: 8rem;
 
   --radius-sm: 0.5rem; --radius-md: 0.75rem; --radius-lg: 1rem;
-  --radius-xl: 1.5rem; --radius-2xl: 2rem; --radius-3xl: 2.5rem; --radius-full: 9999px;
+  --radius-xl: 1rem; --radius-2xl: 1.45rem; --radius-3xl: 2.5rem; --radius-full: 9999px;
 
   --transition-fast: 200ms cubic-bezier(0.16, 1, 0.3, 1);
   --transition-base: 400ms cubic-bezier(0.16, 1, 0.3, 1);
@@ -128,9 +114,9 @@ img { max-width: 100%; height: auto; display: block; }
 
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: var(--ocean-200); border-radius: var(--radius-full); }
-::-webkit-scrollbar-thumb:hover { background: var(--ocean); }
-::selection { background: var(--ocean-200); color: var(--ocean-darkest); }
+::-webkit-scrollbar-thumb { background: var(--green-200); border-radius: var(--radius-full); }
+::-webkit-scrollbar-thumb:hover { background: var(--green); }
+::selection { background: var(--green-200); color: var(--green-darkest); }
 
 .container { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-6); }
 .container-narrow { max-width: var(--container-narrow); }
@@ -149,7 +135,7 @@ img { max-width: 100%; height: auto; display: block; }
   transition: all var(--transition-base);
   position: relative;
   overflow: hidden;
-  border: 1px solid rgba(2, 132, 199, 0.15);
+  border: 1px solid rgba(57, 112, 68, 0.26);
   border-top-color: rgba(255, 255, 255, 0.9);
   border-left-color: rgba(255, 255, 255, 0.6);
 }
@@ -158,13 +144,13 @@ img { max-width: 100%; height: auto; display: block; }
 .glass-card::before {
   content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   border-radius: inherit; margin: -1px;
-  background: linear-gradient(135deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 40%, rgba(2, 132, 199, 0.05) 100%);
+  background: linear-gradient(135deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 40%, rgba(57, 112, 68, 0.05) 100%);
 }
 
 /* Mouse hover spotlight - ICE/OCEAN BLUE */
 .glass-card::after {
   content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  background: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(2, 132, 199, 0.15), transparent 40%);
+  background: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(57, 112, 68, 0.15), transparent 40%);
   opacity: 0; transition: opacity var(--transition-base);
 }
 
@@ -184,7 +170,7 @@ img { max-width: 100%; height: auto; display: block; }
   background-clip: text;
 }
 .gradient-text-hero {
-  background: linear-gradient(135deg, var(--ocean-dark) 0%, var(--ocean) 30%, var(--ice-light) 60%, var(--ocean-light) 100%);
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 30%, #477b39 60%, #985124 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -197,13 +183,13 @@ img { max-width: 100%; height: auto; display: block; }
   padding: var(--space-4) var(--space-8);
   font-family: var(--font-accent); font-weight: 600; font-size: var(--text-base);
   font-style: normal !important;
-  border-radius: var(--radius-full); transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border-radius: var(--radius-xl); transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   position: relative; overflow: hidden; letter-spacing: -0.01em; cursor: pointer;
 }
 
 .btn-primary {
   background: var(--gradient-primary); color: white;
-  box-shadow: inset 0 1px 1px rgba(255,255,255,0.4), 0 8px 24px rgba(2, 132, 199, 0.22);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,0.4), 0 8px 24px rgba(57, 112, 68, 0.22);
 }
 
 .btn-primary::before {
@@ -219,27 +205,27 @@ img { max-width: 100%; height: auto; display: block; }
   border-radius: inherit; transition: opacity var(--transition-base);
 }
 
-.btn-primary:hover { transform: translateY(-2px) scale(1.02); box-shadow: inset 0 1px 1px rgba(255,255,255,0.6), 0 12px 32px rgba(2, 132, 199, 0.35); }
+.btn-primary:hover { transform: translateY(-2px) scale(1.02); box-shadow: inset 0 1px 1px rgba(255,255,255,0.6), 0 12px 32px rgba(57, 112, 68, 0.35); }
 .btn-primary:hover::before { opacity: 1; }
 .btn-primary:hover::after { opacity: 0.6; animation: spin 4s linear infinite; }
 .btn-primary:active { transform: translateY(1px) scale(0.98); }
 
 .btn-secondary {
-  background: rgba(255,255,255,0.85); color: var(--ocean-dark);
-  border: 1px solid rgba(2, 132, 199, 0.12); backdrop-filter: var(--glass-blur);
+  background: #fff9e9; color: var(--green-dark);
+  border: 1px solid #668161; backdrop-filter: var(--glass-blur);
   box-shadow: var(--shadow-subtle), var(--inner-light);
 }
 
 .btn-secondary:hover {
-  background: white; border-color: rgba(2, 132, 199, 0.25);
+  background: white; border-color: rgba(57, 112, 68, 0.25);
   transform: translateY(-2px); box-shadow: var(--shadow-elevated), var(--inner-light-strong);
 }
 
 .btn-ghost {
-  background: transparent; color: var(--ocean-dark);
+  background: transparent; color: var(--green-dark);
   border: 1px solid transparent;
 }
-.btn-ghost:hover { background: var(--ocean-50); border-color: var(--glass-border); }
+.btn-ghost:hover { background: var(--green-50); border-color: var(--glass-border); }
 
 .btn-lg { padding: 18px 36px; font-size: var(--text-lg); }
 .btn-sm { padding: 8px 18px; font-size: var(--text-sm); }
@@ -250,7 +236,7 @@ img { max-width: 100%; height: auto; display: block; }
 .glass-panel-heavy {
   background: var(--glass-bg);
   backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid rgba(2, 132, 199, 0.15);
+  border: 1px solid rgba(57, 112, 68, 0.26);
   border-top-color: rgba(255, 255, 255, 0.9);
   border-left-color: rgba(255, 255, 255, 0.6);
   border-radius: var(--radius-2xl);
@@ -272,15 +258,15 @@ select.input { appearance: none; cursor: pointer; background-image: url("data:im
 /* Inputs */
 .input {
   width: 100%; padding: 14px 18px;
-  background: rgba(255,255,255,0.7); border: 1px solid rgba(2, 132, 199, 0.15);
+  background: rgba(255,255,255,0.7); border: 1px solid rgba(57, 112, 68, 0.26);
   border-radius: var(--radius-xl); font-family: var(--font-body); font-size: var(--text-sm);
   color: var(--text-primary); transition: all 0.3s ease;
   box-shadow: inset 0 2px 6px rgba(0,0,0,0.02);
 }
 .input:hover { background: rgba(255,255,255,0.9); }
 .input:focus {
-  background: white; border-color: var(--ocean); outline: none;
-  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.2), inset 0 2px 4px rgba(0,0,0,0.02);
+  background: white; border-color: var(--green); outline: none;
+  box-shadow: 0 0 0 4px rgba(134, 187, 120, 0.2), inset 0 2px 4px rgba(0,0,0,0.02);
 }
 .input::placeholder { color: var(--text-tertiary); }
 
@@ -291,8 +277,8 @@ select.input { appearance: none; cursor: pointer; background-image: url("data:im
   border-radius: var(--radius-full); font-family: var(--font-accent);
   letter-spacing: 0.05em; text-transform: uppercase;
 }
-.badge-primary { background: rgba(2, 132, 199, 0.08); color: var(--ocean-dark); border: 1px solid rgba(2, 132, 199, 0.15); }
-.badge-premium { background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(2, 132, 199, 0.08)); color: var(--ocean-dark); border: 1px solid rgba(56, 189, 248, 0.25); }
+.badge-primary { background: rgba(57, 112, 68, 0.08); color: var(--green-dark); border: 1px solid rgba(57, 112, 68, 0.26); }
+.badge-premium { background: linear-gradient(135deg, rgba(134, 187, 120, 0.12), rgba(57, 112, 68, 0.08)); color: var(--green-dark); border: 1px solid rgba(134, 187, 120, 0.25); }
 
 /* Typography Globals */
 .section {
@@ -336,7 +322,7 @@ select.input { appearance: none; cursor: pointer; background-image: url("data:im
 /* Desktop custom cursor effect */
 .cursor-glow {
   position: fixed; width: 400px; height: 400px; border-radius: 50%; pointer-events: none;
-  background: radial-gradient(circle, rgba(56, 189, 248, 0.1) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(134, 187, 120, 0.1) 0%, transparent 70%);
   transform: translate(-50%, -50%); z-index: 9999; filter: blur(30px);
   mix-blend-mode: multiply;
 }

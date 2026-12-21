@@ -17,6 +17,7 @@ const footerLinks = {
   menu: [
     { href: '/', label: 'Beranda' },
     { href: '/services', label: 'Semua Layanan' },
+    { href: '/katalog', label: 'Katalog' },
     { href: '/order', label: 'Buat Pesanan' },
     { href: '/contact', label: 'Kontak' },
   ],
