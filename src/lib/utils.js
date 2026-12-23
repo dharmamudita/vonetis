@@ -19,8 +19,8 @@ export const WHATSAPP_DISPLAY = '+62 897-3207-214';
 /**
  * Social Media URLs
  */
-export const INSTAGRAM_URL = 'https://www.instagram.com/vonetisofficial';
-export const TIKTOK_URL = 'https://www.tiktok.com/@vonetisofficial';
+export const INSTAGRAM_URL = 'https://www.instagram.com/voltxdharma';
+export const TIKTOK_URL = 'https://www.tiktok.com/@voltxdharma';
 
 /**
  * Build a wa.me link with optional pre-filled message

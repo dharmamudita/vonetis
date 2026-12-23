@@ -117,7 +117,7 @@ export default function ContactPage() {
                       </svg>
                     ),
                     label: 'Instagram',
-                    value: '@vonetisofficial',
+                    value: '@voltxdharma',
                     href: INSTAGRAM_URL,
                   },
                   {
@@ -127,7 +127,7 @@ export default function ContactPage() {
                       </svg>
                     ),
                     label: 'TikTok',
-                    value: '@vonetisofficial',
+                    value: '@voltxdharma',
                     href: TIKTOK_URL,
                   },
                   { icon: <MapPin size={20} />, label: 'Lokasi', value: 'Indonesia' },
